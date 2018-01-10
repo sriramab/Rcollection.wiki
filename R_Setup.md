@@ -2,4 +2,6 @@
 
 ### Change package installation library
 
-`.libPaths("C:/somefolder/library")`
+```r
+.libPaths("C:/somefolder/library")
+```
