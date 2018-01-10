@@ -1,5 +1,5 @@
 # Setup
 
-### Change installation library
+### Change package installation library
 
 `.libPaths("C:/somefolder/library")`
